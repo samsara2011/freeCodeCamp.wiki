@@ -6,7 +6,7 @@
      };
 
     function checkObj(checkProp) {
-   // Your Code Here
+    // Your Code Here
     if (myObj.hasOwnProperty(checkProp)){
       
     return myObj[checkProp];
@@ -15,4 +15,4 @@
     }
 
     // Test your code by modifying these values
-checkObj("gift");
+    checkObj("gift");
